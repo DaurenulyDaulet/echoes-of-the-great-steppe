@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Echoes of the Great Steppe · Otrar</title>
+<style>
+body{margin:0;overflow:hidden;color:#fff6d7;background:#173942;font:16px/1.45 system-ui;touch-action:none;user-select:none}
+canvas{display:block;cursor:grab}header,footer,aside{position:fixed;padding:16px;background:#102e35ed;border-radius:18px;max-width:calc(100vw - 60px)}
+header{top:12px;left:12px;pointer-events:none}b{color:#ffcc73;letter-spacing:2px;font-size:12px}h1{font:26px Georgia;margin:4px 0}
+footer{bottom:12px;left:50%;transform:translateX(-50%);text-align:center;width:max-content}
+button{background:#ffd281;border:0;border-radius:12px;color:#153b41;font:bold 16px system-ui;padding:12px;margin:3px;cursor:pointer;touch-action:none}
+aside{top:48%;left:50%;transform:translate(-50%,-50%);width:400px;box-shadow:0 15px 80px #1239;max-height:65vh;overflow:auto}
+a{color:#ffda8d}#hint{margin-bottom:6px}#pad{display:none}
+@media(pointer:coarse),(max-width:700px){#pad{display:block}small{display:none}h1{font-size:20px}header,footer{padding:10px}aside{top:43%}}
+</style>
+<header><b>KAZAKHSTAN / OTRAR</b><h1>Echoes of the Great Steppe</h1><div id="task"></div></header>
+<footer><div id="hint"></div><small>WASD to walk · Drag to look · ← → to turn · E to inspect</small>
+<div id="pad"><button data-k="ArrowLeft">↶</button><button data-k="KeyW">▲</button><button data-k="KeyS">▼</button><button data-k="ArrowRight">↷</button></div></footer>
+<aside hidden></aside>
+<script src="build/three.min.js"></script><script src="game.js"></script></html>
